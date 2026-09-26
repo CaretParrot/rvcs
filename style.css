@@ -71,6 +71,7 @@ footer * {
 iframe {
     width: 100%;
     aspect-ratio: 2;
+    padding: 0;
 }
 
 time {
@@ -99,7 +100,7 @@ time {
     }
 
     iframe {
-        aspect-ratio: 1;
+        aspect-ratio: 1 / 2;
     }
 
     #bio,
